@@ -1,0 +1,11 @@
+services:
+  xunlei-subtitles:
+    build: .
+    container_name: xunlei-subtitles
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      - PORT=8787
+      # Optional: provide TMDB API key for enhanced Chinese title & episode runtime accuracy
+      # - TMDB_API_KEY=your_tmdb_api_key

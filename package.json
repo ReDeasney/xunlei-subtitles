@@ -1,0 +1,27 @@
+{
+  "name": "xunlei-subtitles",
+  "version": "1.0.0",
+  "description": "Zero-dependency Xunlei Subtitle Addon for EplayerX, Stremio, Omni, Harbor & WWPlayer Nexus",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/test.mjs"
+  },
+  "keywords": [
+    "eplayerx",
+    "stremio",
+    "stremio-addon",
+    "subtitles",
+    "xunlei",
+    "wwplayer",
+    "chinese-subtitles",
+    "cloudflare-workers",
+    "vercel"
+  ],
+  "author": "ReDeasney",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
