@@ -26,6 +26,17 @@
 
 ---
 
+## 开箱即用（公网演示实例）
+
+不想自己部署的话，可以直接复制下方基于 Cloudflare Workers 托管的免费公网实例到 **EplayerX / Stremio / Omni / Harbor**：
+
+- **Manifest 插件地址**：`https://xunlei-subtitles.redeasney.workers.dev/manifest.json`
+- **图形化配置与在线测搜页**：https://xunlei-subtitles.redeasney.workers.dev/configure
+
+*(如需长期高并发使用或分享给大量群友，仍建议按下方方案 1 分钟免费部署一份专属实例。)*
+
+---
+
 ## 免费部署方案（任选其一，全部 0 元）
 
 ### 方案一：Vercel 一键免费部署（最简单 · 1 分钟搞定）
